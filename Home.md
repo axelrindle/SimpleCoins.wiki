@@ -8,7 +8,7 @@ Here you will find
 ***
 
 ## What do you need?
-* [https://github.com/axelrindle/SimpleCoins/wiki/Commands](Commands)
+* [Commands](https://github.com/axelrindle/SimpleCoins/wiki/Commands)
 * Configuration
 * API
 
