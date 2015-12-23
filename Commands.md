@@ -30,3 +30,8 @@ If {player} is new, the plugin will send an error message, that this player has 
 ### /sc set {player} {amount}
 Sets the amount of coins in {player}'s account to {amount}.
 Amount must be greater than or equals to 0.
+
+***
+
+### /sc reload
+Immediately reloads the main config and reinitialisates the database connection (if used). Otherwise the **database.yml** will be reloaded.
