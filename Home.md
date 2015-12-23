@@ -7,4 +7,11 @@ Here you will find
 
 ***
 
+## What do you need?
+* [https://github.com/axelrindle/SimpleCoins/wiki/Commands](Commands)
+* Configuration
+* API
+
+***
+
 ![Logo](http://i.imgur.com/L7QgzUY.png)
