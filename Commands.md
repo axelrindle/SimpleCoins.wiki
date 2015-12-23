@@ -1,4 +1,3 @@
-# Commands
 ### /sc
 This is the main command, which displays a help site with all commands.
 
