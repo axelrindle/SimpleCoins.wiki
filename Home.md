@@ -12,7 +12,3 @@ Here you will find
 * [Configuration](https://github.com/axelrindle/SimpleCoins/wiki/Configuration)
 * [API](https://github.com/axelrindle/SimpleCoins/wiki/API)
 * How-to's
-
-***
-
-![Logo](http://i.imgur.com/L7QgzUY.png)
