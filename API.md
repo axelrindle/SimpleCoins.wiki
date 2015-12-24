@@ -23,3 +23,8 @@ For adding coins, write `CoinManager.setCoins({player}, {coins});`.
 The amount must be greater than 0!
 
 For retrieving the amount of coins, write `CoinManager.getCoins({player});`.
+
+## Examples
+![Example 1](http://i.imgur.com/EC4mjor.png)
+
+!!!ONLY AN EXAMPLE! YOU MUST CODE THE GAME SYSTEM YOURSELF!!!
