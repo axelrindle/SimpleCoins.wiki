@@ -10,7 +10,7 @@ Here you will find
 ## What do you need?
 * [Commands](https://github.com/axelrindle/SimpleCoins/wiki/Commands)
 * [Configuration](https://github.com/axelrindle/SimpleCoins/wiki/Configuration)
-* API
+* [API](https://github.com/axelrindle/SimpleCoins/wiki/API)
 * How-to's
 
 ***
