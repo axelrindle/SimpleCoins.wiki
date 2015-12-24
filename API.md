@@ -9,3 +9,6 @@ If not, look here for help: (Google is you best friend)
 * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
 * [Netbeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/help/configuring-module-dependencies-and-libraries.html)
+
+## How to use
+Everything you need is the class `CoinManager`.
