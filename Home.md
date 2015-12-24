@@ -9,8 +9,9 @@ Here you will find
 
 ## What do you need?
 * [Commands](https://github.com/axelrindle/SimpleCoins/wiki/Commands)
-* Configuration
+* [Configuration](https://github.com/axelrindle/SimpleCoins/wiki/Configuration)
 * API
+* How-to's
 
 ***
 
