@@ -1,3 +1,5 @@
+**Note: The WIKI is not finished yet!**
+
 # Welcome to the SimpleCoins wiki!
 Here you will find
 
