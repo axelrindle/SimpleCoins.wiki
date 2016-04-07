@@ -25,5 +25,3 @@ For retrieving the amount of coins, write `CoinManager.getCoins({player});`.
 
 ## Examples
 ![Example 1](http://i.imgur.com/EC4mjor.png)
-
-!!!ONLY AN EXAMPLE! YOU MUST CODE THE GAME SYSTEM YOURSELF!!!
