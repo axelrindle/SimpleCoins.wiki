@@ -24,4 +24,13 @@ The amount must be greater than 0!
 For retrieving the amount of coins, write `CoinManager.getCoins({player});`.
 
 ## Examples
-![Example 1](http://i.imgur.com/EC4mjor.png)
+```java
+public void onPlayerWin(Player p, Game game) {
+  CoinManager.addCoins(p, 100);
+}
+
+public void onPlayerKill(Player killer, Player killed) {
+  CoinManager.addCoins(killer, 10);
+  CoinManager.removeCoins(killed, 2);
+}
+```
