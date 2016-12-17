@@ -18,7 +18,7 @@ For adding coins, write `CoinManager.addCoins({player}, {coins});`.
 For removing coins, write `CoinManager.removeCoins({player}, {coins});`.
 The amount must be less than the amount of coins the player has and greater than 0!
 
-For adding coins, write `CoinManager.setCoins({player}, {coins});`.
+For setting the amount of coins, write `CoinManager.setCoins({player}, {coins});`.
 The amount must be greater than 0!
 
 For retrieving the amount of coins, write `CoinManager.getCoins({player});`.
