@@ -1,1 +1,1 @@
-BukkitDev Page: http://dev.bukkit.org/bukkit-plugins/simplecoins/
+BukkitDev Page: http://dev.bukkit.org/projects/simplecoins/
