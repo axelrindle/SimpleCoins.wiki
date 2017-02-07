@@ -1,4 +1,4 @@
-<pre><code>
+```yml
 # This is the SimpleCoins configuration file.
 # 
 # Here you can configure EVERY aspect of the plugin.
@@ -71,4 +71,4 @@ Messages:
 
   # Message for no permission
   NoPermission: '&cYou are not allowed to do this!'
-</code></pre>
+```
