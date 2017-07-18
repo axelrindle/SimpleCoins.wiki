@@ -3,7 +3,7 @@ For example, you are making a pvp game and you want to give a player 10 Coins pe
 
 ## Including
 I think you know how to include librarys into your project. 
-If not, look here for help: (Google is you best friend)
+If not, look here for help: (Google is your best friend)
 
 * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
 * [Netbeans](http://stackoverflow.com/questions/4879903/how-to-add-a-jar-in-netbeans)
