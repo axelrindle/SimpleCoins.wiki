@@ -2,7 +2,7 @@ The API is here to make it possible for you to include the coin system into your
 For example, you are making a pvp game and you want to give a player 10 Coins per kill. Then just include the plugin as a library and start coding.
 
 ## Including
-I think you know how to include librarys into your project. 
+I think you know how to include libraries into your project. 
 If not, look here for help: (Google is your best friend)
 
 * [Eclipse](http://stackoverflow.com/questions/3280353/how-to-import-a-jar-in-eclipse)
