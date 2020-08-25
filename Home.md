@@ -7,10 +7,4 @@ Here you will find
 * how to configure the plugin
 * API documentation and examples
 
-***
-
-## What do you need?
-* [Commands](https://github.com/axelrindle/SimpleCoins/wiki/Commands)
-* [Configuration](https://github.com/axelrindle/SimpleCoins/wiki/Configuration)
-* [API](https://github.com/axelrindle/SimpleCoins/wiki/API)
-* How-to's
+Please use the sidebar for navigation.
