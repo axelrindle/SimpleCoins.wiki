@@ -1,10 +1,7 @@
-**Note: The wiki is not finished yet!**
+What you'll find in this wiki:
 
-# Welcome to the SimpleCoins wiki!
-Here you will find
-
-* Every command with description and usage
-* how to configure the plugin
+* Command usage and description
+* Configuration information and examples
 * API documentation and examples
 
 Please use the sidebar for navigation.
