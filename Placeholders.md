@@ -1,4 +1,4 @@
-As of v0.5 SimpleCoins integrates with PlaceholderAPI and provides some custom placeholders.
+As of [v0.5](https://github.com/axelrindle/SimpleCoins/releases/tag/v0.5) SimpleCoins integrates with PlaceholderAPI and provides some custom placeholders.
 
 | Placeholder | Description |
 | ---- | ---- |
