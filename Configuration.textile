@@ -35,3 +35,4 @@ Database:
   
   # The password to authentificate the user
   Password: password
+```
